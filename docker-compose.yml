@@ -1,0 +1,7 @@
+services:
+  api:
+    build: .
+    container_name: ci-cd-learn-api
+    restart: unless-stopped
+    ports:
+      - "${APP_PORT:-8000}:8000"
